@@ -1,17 +1,18 @@
 ---
 name: Tumblr Backup
-tagline: Recuperare i propri post quando la piattaforma non te li dà
-description: Un backup che non dipende dall'attesa di Tumblr, perché lo script legge il token dalla pagina pubblica del blog, scarica tutti i post dall'API interna e li impagina in un unico file HTML. I dati sono tuoi, il file resta sul tuo computer.
-highlight: Token dalla pagina, nessuna chiave da chiedere
+tagline: Un backup che non aspetta la piattaforma
+description: Script Python che legge il token dalla pagina pubblica del blog, scarica tutti i post dall'API interna seguendo la paginazione e li impagina in un unico file HTML. Niente export ufficiale, niente attesa.
+highlight: API interna · paginazione · HTML unico
 stack:
-  - Python
-languages: [Python]
+  linguaggi: [Python]
 types: [tool, automation, web-scraping]
 priority: 5
 status: finished
 start_date: 2023-03
 end_date: 2023-03
 ---
+
+Un backup completo di un blog Tumblr che parte dalla pagina pubblica e non aspetta l'export ufficiale.
 
 ## Contesto
 
@@ -54,6 +55,6 @@ La classe costruisce gli URL dell'API a partire dal nome del blog, sostituisce g
 
 ## Stato e limiti
 
-Progetto concluso e non mantenuto: ha fatto il suo lavoro una volta, per un blog che poi ho cancellato.
+Progetto concluso: ha fatto il suo lavoro una volta, per un blog che poi ho cancellato.
 
 I limiti: dipende da un'API interna e non documentata, quindi può smettere di funzionare da un giorno all'altro; le immagini restano collegate ai loro indirizzi originali, quindi il file non è un archivio completo se Tumblr le rimuove; e non c'è ripresa, se l'esecuzione si interrompe si ricomincia da capo.
